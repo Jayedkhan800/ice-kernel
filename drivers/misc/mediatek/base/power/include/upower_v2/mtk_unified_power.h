@@ -7,6 +7,9 @@
 #ifndef MTK_UNIFIED_POWER_H
 #define MTK_UNIFIED_POWER_H
 
+/* Include stub definitions for missing platform-specific config */
+#include "upower_defs.h"
+
 #include <linux/sched/topology.h>
 #ifdef __cplusplus
 extern "C" {

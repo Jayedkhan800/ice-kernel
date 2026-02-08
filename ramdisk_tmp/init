@@ -1,0 +1,12 @@
+#!/system/bin/sh
+# Minimal init script for Redmi A1
+
+mount -t devtmpfs devtmpfs /dev 2>/dev/null || true
+mount -t proc proc /proc 2>/dev/null || true
+mount -t sysfs sysfs /sys 2>/dev/null || true
+
+# Load kernel modules if any
+find /lib -name "*.ko" -exec insmod {} \; 2>/dev/null || true
+
+# Run shell
+exec /system/bin/sh

@@ -1,0 +1,420 @@
+make[1]: Entering directory '/home/ja/dtgen/out'
+  GEN     ./Makefile
+scripts/kconfig/conf  --syncconfig Kconfig
+drivers/misc/mediatek/base/power/Kconfig:90:warning: ignoring type redefinition of 'MTK_QOS_FRAMEWORK' from 'tristate' to 'bool'
+drivers/input/touchscreen/mediatek/chipone-tddi_9916/Kconfig:1:warning: ignoring unsupported character ''
+drivers/input/touchscreen/mediatek/chipone-tddi_9916/Kconfig:2:warning: ignoring unsupported character ''
+drivers/input/touchscreen/mediatek/chipone-tddi_9916/Kconfig:3:warning: ignoring unsupported character ''
+drivers/input/touchscreen/mediatek/chipone-tddi_9916/Kconfig:4:warning: ignoring unsupported character ''
+drivers/input/touchscreen/mediatek/goodix_berlin_driver/Kconfig:4:warning: ignoring type redefinition of 'TOUCHSCREEN_GOODIX_BRL' from 'bool' to 'tristate'
+drivers/power/supply/mediatek/charger/Kconfig:199:warning: ignoring type redefinition of 'CHARGER_BQ25890' from 'tristate' to 'bool'
+drivers/power/supply/mediatek/charger/Kconfig:199:warning: ignoring type redefinition of 'CHARGER_BQ25890' from 'tristate' to 'bool'
+drivers/power/supply/mediatek/charger/Kconfig:199:warning: ignoring type redefinition of 'CHARGER_BQ25890' from 'tristate' to 'bool'
+drivers/power/supply/mediatek/charger/Kconfig:199:warning: ignoring type redefinition of 'CHARGER_BQ25890' from 'tristate' to 'bool'
+drivers/power/supply/mediatek/charger/Kconfig:199:warning: ignoring type redefinition of 'CHARGER_BQ25890' from 'tristate' to 'bool'
+drivers/power/supply/mediatek/charger/Kconfig:199:warning: ignoring type redefinition of 'CHARGER_BQ25890' from 'tristate' to 'bool'
+drivers/power/supply/mediatek/charger/Kconfig:199:warning: ignoring type redefinition of 'CHARGER_BQ25890' from 'tristate' to 'bool'
+drivers/power/supply/mediatek/charger/Kconfig:199:warning: ignoring type redefinition of 'CHARGER_BQ25890' from 'tristate' to 'bool'
+drivers/power/supply/mediatek/charger/Kconfig:199:warning: ignoring type redefinition of 'CHARGER_BQ25890' from 'tristate' to 'bool'
+drivers/power/supply/mediatek/charger/Kconfig:199:warning: ignoring type redefinition of 'CHARGER_BQ25890' from 'tristate' to 'bool'
+drivers/power/supply/mediatek/charger/Kconfig:199:warning: ignoring type redefinition of 'CHARGER_BQ25890' from 'tristate' to 'bool'
+drivers/soc/mediatek/Kconfig:7:warning: ignoring type redefinition of 'MTK_CMDQ' from 'bool' to 'tristate'
+drivers/input/touchscreen/mediatek/hxchipset_hx83102p/Kconfig:19:warning: choice value used outside its choice group
+drivers/input/touchscreen/mediatek/hxchipset_hx83102p/Kconfig:28:warning: choice value used outside its choice group
+drivers/input/touchscreen/mediatek/hxchipset_hx83102p/Kconfig:16:warning: choice default symbol 'TOUCHSCREEN_HIMAX_INCELL' is not contained in the choice
+.config:7830:warning: override: reassigning to symbol MTK_IOMMU_V2
+.config:7832:warning: override: reassigning to symbol IOMMU_DMA
+  GEN     ./Makefile
+*MTK_GPU_VERSION 2 = lorne
+  Using .. as source for kernel
+  CALL    ../scripts/checksyscalls.sh
+  CHK     include/generated/compile.h
+ION: enable aosp ion
+  CC      arch/arm64/mm/dma-mapping.o
+  CC      kernel/time/time.o
+  CC      kernel/sched/fair.o
+  AR      arch/arm64/mm/built-in.a
+In file included from ../kernel/sched/fair.c:23:
+In file included from ../kernel/sched/sched.h:10:
+In file included from ../include/linux/sched/cpufreq.h:6:
+In file included from ../include/linux/sched/../../../drivers/misc/mediatek/base/power/include/mtk_upower.h:10:
+../include/linux/sched/../../../drivers/misc/mediatek/base/power/include/upower_v2/mtk_unified_power.h:101:5: warning: 'UPOWER_LOG' is not defined, evaluates to 0 [-Wundef]
+#if UPOWER_LOG
+    ^
+  CC      kernel/sched/rt.o
+In file included from ../kernel/sched/rt.c:6:
+In file included from ../kernel/sched/sched.h:10:
+In file included from ../include/linux/sched/cpufreq.h:6:
+In file included from ../include/linux/sched/../../../drivers/misc/mediatek/base/power/include/mtk_upower.h:10:
+../include/linux/sched/../../../drivers/misc/mediatek/base/power/include/upower_v2/mtk_unified_power.h:101:5: warning: 'UPOWER_LOG' is not defined, evaluates to 0 [-Wundef]
+#if UPOWER_LOG
+    ^
+../kernel/sched/fair.c:6617:22: error: use of undeclared identifier 'perf_order_domains'
+        list_for_each(pos, &perf_order_domains) {
+                            ^
+../kernel/sched/fair.c:6617:22: error: use of undeclared identifier 'perf_order_domains'
+../kernel/sched/fair.c:6618:12: error: incomplete definition of type 'struct perf_order_domain'
+                domain = list_entry(pos, struct perf_order_domain,
+                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../include/linux/list.h:396:2: note: expanded from macro 'list_entry'
+        container_of(ptr, type, member)
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../include/linux/kernel.h:971:51: note: expanded from macro 'container_of'
+        BUILD_BUG_ON_MSG(!__same_type(*(ptr), ((type *)0)->member) &&   \
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+../include/linux/compiler_types.h:163:74: note: expanded from macro '__same_type'
+#define __same_type(a, b) __builtin_types_compatible_p(typeof(a), typeof(b))
+                                                                         ^
+note: (skipping 1 expansions in backtrace; use -fmacro-backtrace-limit=0 to see all)
+../include/linux/compiler.h:416:22: note: expanded from macro 'compiletime_assert'
+        _compiletime_assert(condition, msg, __compiletime_assert_, __COUNTER__)
+        ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../include/linux/compiler.h:404:23: note: expanded from macro '_compiletime_assert'
+        __compiletime_assert(condition, msg, prefix, suffix)
+        ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../include/linux/compiler.h:396:9: note: expanded from macro '__compiletime_assert'
+                if (!(condition))                                       \
+                      ^~~~~~~~~
+../kernel/sched/fair.c:6614:9: note: forward declaration of 'struct perf_order_domain'
+        struct perf_order_domain *domain;
+               ^
+../kernel/sched/fair.c:6618:12: error: offsetof of incomplete type 'struct perf_order_domain'
+                domain = list_entry(pos, struct perf_order_domain,
+                         ^               ~~~~~~
+../include/linux/list.h:396:2: note: expanded from macro 'list_entry'
+        container_of(ptr, type, member)
+        ^                 ~~~~
+../include/linux/kernel.h:974:21: note: expanded from macro 'container_of'
+        ((type *)(__mptr - offsetof(type, member))); })
+                           ^        ~~~~
+../include/linux/stddef.h:17:32: note: expanded from macro 'offsetof'
+#define offsetof(TYPE, MEMBER)  __compiler_offsetof(TYPE, MEMBER)
+                                ^                   ~~~~
+../include/linux/compiler_types.h:255:35: note: expanded from macro '__compiler_offsetof'
+#define __compiler_offsetof(a, b)       __builtin_offsetof(a, b)
+                                        ^                  ~
+../kernel/sched/fair.c:6614:9: note: forward declaration of 'struct perf_order_domain'
+        struct perf_order_domain *domain;
+               ^
+../kernel/sched/fair.c:6618:10: error: assigning to 'struct perf_order_domain *' from incompatible type 'void'
+                domain = list_entry(pos, struct perf_order_domain,
+                       ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../kernel/sched/fair.c:6620:26: error: incomplete definition of type 'struct perf_order_domain'
+                for_each_cpu(i, &domain->possible_cpus) {
+                                 ~~~~~~^
+../include/linux/cpumask.h:256:32: note: expanded from macro 'for_each_cpu'
+                (cpu) = cpumask_next((cpu), (mask)),    \
+                                             ^~~~
+../kernel/sched/fair.c:6614:9: note: forward declaration of 'struct perf_order_domain'
+        struct perf_order_domain *domain;
+               ^
+../kernel/sched/fair.c:6927:16: warning: variable 'target_util' set but not used [-Wunused-but-set-variable]
+        unsigned long target_util = ULONG_MAX;
+                      ^
+../kernel/sched/fair.c:7661:37: warning: comparison of distinct pointer types ('typeof (1) *' (aka 'int *') and 'typeof ((best_energy >> 4)) *' (aka 'unsigned long *')) [-Wcompare-distinct-pointer-types]
+                                if((best_energy - cur_energy) > max(1, (best_energy >> 4))) {
+                                                                ^~~~~~~~~~~~~~~~~~~~~~~~~~
+../include/linux/kernel.h:859:19: note: expanded from macro 'max'
+#define max(x, y)       __careful_cmp(x, y, >)
+                        ^~~~~~~~~~~~~~~~~~~~~~
+../include/linux/kernel.h:843:24: note: expanded from macro '__careful_cmp'
+        __builtin_choose_expr(__safe_cmp(x, y), \
+                              ^~~~~~~~~~~~~~~~
+../include/linux/kernel.h:833:4: note: expanded from macro '__safe_cmp'
+                (__typecheck(x, y) && __no_side_effects(x, y))
+                 ^~~~~~~~~~~~~~~~~
+../include/linux/kernel.h:819:29: note: expanded from macro '__typecheck'
+                (!!(sizeof((typeof(x) *)1 == (typeof(y) *)1)))
+                           ~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~
+3 warnings and 6 errors generated.
+make[3]: *** [../scripts/Makefile.build:333: kernel/sched/fair.o] Error 1
+make[3]: *** Waiting for unfinished jobs....
+  CC      kernel/trace/trace_clock.o
+  CC      kernel/time/timer.o
+../kernel/sched/rt.c:1445:22: warning: variable 'curr' set but not used [-Wunused-but-set-variable]
+        struct task_struct *curr;
+                            ^
+../kernel/sched/rt.c:1773:6: error: implicit declaration of function 'pod_is_ready' [-Werror,-Wimplicit-function-declaration]
+        if (pod_is_ready()) {
+            ^
+../kernel/sched/rt.c:1774:3: error: implicit declaration of function 'for_each_perf_domain_ascending' [-Werror,-Wimplicit-function-declaration]
+                for_each_perf_domain_ascending(domain) {
+                ^
+../kernel/sched/rt.c:1774:41: error: expected ';' after expression
+                for_each_perf_domain_ascending(domain) {
+                                                      ^
+                                                      ;
+../kernel/sched/rt.c:1779:41: error: incomplete definition of type 'struct perf_order_domain'
+                        for_each_cpu(iter_cpu, &tmp_domain[i]->possible_cpus) {
+                                                ~~~~~~~~~~~~~^
+../include/linux/cpumask.h:256:32: note: expanded from macro 'for_each_cpu'
+                (cpu) = cpumask_next((cpu), (mask)),    \
+                                             ^~~~
+../kernel/sched/rt.c:1734:9: note: forward declaration of 'struct perf_order_domain'
+        struct perf_order_domain *domain;
+               ^
+2 warnings and 4 errors generated.
+make[3]: *** [../scripts/Makefile.build:333: kernel/sched/rt.o] Error 1
+make[2]: *** [../scripts/Makefile.build:637: kernel/sched] Error 2
+make[2]: *** Waiting for unfinished jobs....
+  CC      kernel/trace/ring_buffer.o
+  CC      kernel/time/hrtimer.o
+  CC      kernel/time/timekeeping.o
+  CC      kernel/trace/trace.o
+  CC      kernel/time/ntp.o
+  CC      kernel/time/clocksource.o
+  CC      kernel/trace/trace_output.o
+  CC      kernel/trace/trace_seq.o
+  CC      kernel/time/jiffies.o
+  CC      kernel/time/timer_list.o
+  CC      kernel/trace/trace_stat.o
+  CC      kernel/time/timeconv.o
+  CC      kernel/time/timecounter.o
+  CC      kernel/time/alarmtimer.o
+  CC      kernel/time/posix-timers.o
+  CC      kernel/trace/trace_printk.o
+  CC      kernel/trace/trace_sched_switch.o
+  CC      kernel/time/posix-cpu-timers.o
+  CC      kernel/trace/trace_nop.o
+  CC      kernel/trace/blktrace.o
+  CC      kernel/time/posix-clock.o
+  CC      kernel/time/itimer.o
+  CC      kernel/trace/trace_events.o
+  CC      kernel/time/clockevents.o
+  AR      sound/arm/built-in.a
+  AR      sound/atmel/built-in.a
+  CC      sound/core/sound.o
+  CC      kernel/time/tick-common.o
+  CC      sound/core/init.o
+  CC      kernel/trace/trace_export.o
+  CC      sound/core/memory.o
+  CC      kernel/time/tick-broadcast.o
+  CC [M]  drivers/gpu/host1x/bus.o
+  CC      kernel/trace/trace_event_perf.o
+  CC      sound/core/control.o
+  CC      kernel/time/tick-broadcast-hrtimer.o
+  CC [M]  drivers/gpu/host1x/syncpt.o
+  CC      kernel/time/sched_clock.o
+  CC      kernel/trace/trace_events_filter.o
+  CC      kernel/time/tick-oneshot.o
+  CC      kernel/time/tick-sched.o
+  CC [M]  drivers/gpu/host1x/dev.o
+  CC      sound/core/misc.o
+  CC      kernel/trace/trace_events_trigger.o
+  CC [M]  drivers/gpu/host1x/intr.o
+  CC      sound/core/device.o
+  CC      kernel/time/vsyscall.o
+  CC      kernel/time/timer_list_aee.o
+  CC      sound/core/info.o
+  CC [M]  drivers/gpu/host1x/cdma.o
+  AR      kernel/time/built-in.a
+  CC [M]  drivers/gpu/host1x/channel.o
+  CC      kernel/trace/bpf_trace.o
+  CC [M]  drivers/gpu/host1x/job.o
+  CC      sound/core/ctljack.o
+  CC      sound/core/jack.o
+  CC [M]  drivers/gpu/host1x/debug.o
+  CC      sound/core/hwdep.o
+  CC      kernel/trace/power-traces.o
+*MTK_GPU_VERSION 2 = lorne
+  CC [M]  drivers/gpu/host1x/mipi.o
+  CC      kernel/trace/rpm-traces.o
+  CC      sound/core/timer.o
+  CC [M]  drivers/gpu/host1x/hw/host1x01.o
+  CC [M]  drivers/gpu/host1x/hw/host1x02.o
+  CC      kernel/trace/trace_probe.o
+  CC      kernel/trace/trace_uprobe.o
+  CC [M]  drivers/gpu/host1x/hw/host1x04.o
+  CC [M]  drivers/gpu/host1x/hw/host1x05.o
+  CC      sound/core/pcm.o
+  CC      sound/core/pcm_native.o
+  CC [M]  drivers/gpu/host1x/hw/host1x06.o
+  CC      kernel/trace/trace_mmstat.o
+../sound/core/pcm_native.c:285:18: warning: variable 'old_mask' set but not used [-Wunused-but-set-variable]
+        struct snd_mask old_mask;
+                        ^
+../sound/core/pcm_native.c:321:22: warning: variable 'old_interval' set but not used [-Wunused-but-set-variable]
+        struct snd_interval old_interval;
+                            ^
+../sound/core/pcm_native.c:362:22: warning: variable 'old_interval' set but not used [-Wunused-but-set-variable]
+        struct snd_interval old_interval;
+                            ^
+../sound/core/pcm_native.c:361:18: warning: variable 'old_mask' set but not used [-Wunused-but-set-variable]
+        struct snd_mask old_mask;
+                        ^
+../sound/core/pcm_native.c:633:22: warning: variable 'old_interval' set but not used [-Wunused-but-set-variable]
+        struct snd_interval old_interval;
+                            ^
+../sound/core/pcm_native.c:632:18: warning: variable 'old_mask' set but not used [-Wunused-but-set-variable]
+        struct snd_mask old_mask;
+                        ^
+  CC      kernel/trace/mtk_trace.o
+  CC      sound/core/pcm_lib.o
+  LD [M]  drivers/gpu/host1x/host1x.o
+  AR      kernel/trace/built-in.a
+make[1]: *** [/home/ja/dtgen/Makefile:1172: kernel] Error 2
+make[1]: *** Waiting for unfinished jobs....
+  CC      sound/core/pcm_misc.o
+6 warnings generated.
+  AR      sound/drivers/mpu401/built-in.a
+  CC      sound/core/pcm_memory.o
+  AR      sound/drivers/opl3/built-in.a
+  AR      sound/drivers/pcsp/built-in.a
+  AR      sound/drivers/opl4/built-in.a
+  AR      sound/firewire/built-in.a
+  AR      sound/drivers/vx/built-in.a
+  CC      sound/core/memalloc.o
+  AR      sound/drivers/built-in.a
+  CC      sound/core/pcm_timer.o
+  CC      sound/core/pcm_drm_eld.o
+  AR      sound/hda/built-in.a
+  CC      sound/core/pcm_iec958.o
+  AR      sound/i2c/other/built-in.a
+  AR      sound/i2c/built-in.a
+  CC      sound/core/pcm_dmaengine.o
+  AR      sound/isa/ad1816a/built-in.a
+  CC      drivers/interconnect/mediatek/mmqos-mtk.o
+  AR      sound/isa/ad1848/built-in.a
+  CC      drivers/interconnect/mediatek/mmqos-hrt.o
+../drivers/interconnect/mediatek/mmqos-mtk.c:40:2: error: implicit declaration of function 'mtk_smi_common_bw_set' [-Werror,-Wimplicit-function-declaration]
+        mtk_smi_common_bw_set(dev, comm_port, value);
+        ^
+../drivers/interconnect/mediatek/mmqos-mtk.c:132:3: error: implicit declaration of function 'mtk_smi_larb_bw_set' [-Werror,-Wimplicit-function-declaration]
+                mtk_smi_larb_bw_set(
+                ^
+2 errors generated.
+make[4]: *** [../scripts/Makefile.build:333: drivers/interconnect/mediatek/mmqos-mtk.o] Error 1
+make[4]: *** Waiting for unfinished jobs....
+  AR      sound/isa/cs423x/built-in.a
+  CC      sound/core/rawmidi.o
+  AR      sound/isa/es1688/built-in.a
+  AR      sound/isa/galaxy/built-in.a
+  AR      sound/isa/gus/built-in.a
+make[3]: *** [../scripts/Makefile.build:637: drivers/interconnect/mediatek] Error 2
+make[2]: *** [../scripts/Makefile.build:637: drivers/interconnect] Error 2
+make[1]: *** [/home/ja/dtgen/Makefile:1172: drivers] Error 2
+  AR      sound/isa/msnd/built-in.a
+  AR      sound/mips/built-in.a
+  AR      sound/isa/opti9xx/built-in.a
+  AR      sound/parisc/built-in.a
+  AR      sound/isa/sb/built-in.a
+  AR      sound/isa/wavefront/built-in.a
+  AR      sound/core/built-in.a
+  AR      sound/pci/ac97/built-in.a
+  AR      sound/pci/ali5451/built-in.a
+  AR      sound/isa/wss/built-in.a
+  AR      sound/pci/asihpi/built-in.a
+  AR      sound/pci/au88x0/built-in.a
+  AR      sound/pcmcia/pdaudiocf/built-in.a
+  AR      sound/pci/aw2/built-in.a
+  AR      sound/pcmcia/vx/built-in.a
+  AR      sound/isa/built-in.a
+  AR      sound/ppc/built-in.a
+  AR      sound/pci/ca0106/built-in.a
+  AR      sound/pcmcia/built-in.a
+  AR      sound/pci/cs46xx/built-in.a
+  AR      sound/sh/built-in.a
+  AR      sound/soc/adi/built-in.a
+  AR      sound/pci/cs5535audio/built-in.a
+  AR      sound/sparc/built-in.a
+  AR      sound/soc/amd/built-in.a
+  AR      sound/soc/atmel/built-in.a
+  AR      sound/spi/built-in.a
+  AR      sound/soc/au1x/built-in.a
+  AR      sound/pci/ctxfi/built-in.a
+  AR      sound/soc/bcm/built-in.a
+  AR      sound/soc/cirrus/built-in.a
+  AR      sound/synth/built-in.a
+  CC [M]  sound/soc/bcm/bcm2835-i2s.o
+  AR      sound/pci/echoaudio/built-in.a
+  AR      sound/pci/emu10k1/built-in.a
+  CC      sound/soc/codecs/richtek_spm_cls.o
+  AR      sound/soc/davinci/built-in.a
+  AR      sound/pci/hda/built-in.a
+  CC      sound/soc/codecs/mt6359.o
+  AR      sound/pci/ice1712/built-in.a
+  AR      sound/pci/korg1212/built-in.a
+  AR      sound/pci/lola/built-in.a
+  LD [M]  sound/soc/bcm/snd-soc-bcm2835-i2s.o
+  AR      sound/pci/lx6464es/built-in.a
+  AR      sound/pci/mixart/built-in.a
+  AR      sound/soc/dwc/built-in.a
+  AR      sound/pci/nm256/built-in.a
+  CC      sound/soc/codecs/mt6359-accdet.o
+  AR      sound/pci/oxygen/built-in.a
+  AR      sound/pci/pcxhr/built-in.a
+  AR      sound/soc/fsl/built-in.a
+  AR      sound/pci/riptide/built-in.a
+  AR      sound/pci/rme9652/built-in.a
+../sound/soc/codecs/mt6359-accdet.c:742:6: error: variable 'ret' set but not used [-Werror,-Wunused-but-set-variable]
+        int ret = 0;
+            ^
+../sound/soc/codecs/mt6359-accdet.c:825:6: error: variable 'ret' set but not used [-Werror,-Wunused-but-set-variable]
+        int ret = 0;
+            ^
+../sound/soc/codecs/mt6359-accdet.c:2091:33: error: variable 'ret' set but not used [-Werror,-Wunused-but-set-variable]
+        u32 efuseval = 0, eintvth = 0, ret = 0;
+                                       ^
+../sound/soc/codecs/mt6359-accdet.c:2142:35: error: variable 'eint_sts' set but not used [-Werror,-Wunused-but-set-variable]
+        u32 irq_status = 0, acc_sts = 0, eint_sts = 0;
+                                         ^
+../sound/soc/codecs/mt6359-accdet.c:2142:22: error: variable 'acc_sts' set but not used [-Werror,-Wunused-but-set-variable]
+        u32 irq_status = 0, acc_sts = 0, eint_sts = 0;
+                            ^
+../sound/soc/codecs/mt6359-accdet.c:2185:6: error: variable 'ret' set but not used [-Werror,-Wunused-but-set-variable]
+        int ret = 0;
+            ^
+../sound/soc/codecs/mt6359-accdet.c:2981:19: error: variable 'res' set but not used [-Werror,-Wunused-but-set-variable]
+        struct resource *res;
+                         ^
+7 errors generated.
+make[4]: *** [../scripts/Makefile.build:333: sound/soc/codecs/mt6359-accdet.o] Error 1
+make[4]: *** Waiting for unfinished jobs....
+  AR      sound/pci/trident/built-in.a
+  AR      sound/usb/6fire/built-in.a
+  AR      sound/pci/vx222/built-in.a
+  AR      sound/usb/bcd2000/built-in.a
+  AR      sound/usb/caiaq/built-in.a
+  AR      sound/pci/ymfpci/built-in.a
+  AR      sound/soc/generic/built-in.a
+  AR      sound/pci/built-in.a
+  CC [M]  sound/soc/generic/simple-card-utils.o
+make[3]: *** [../scripts/Makefile.build:637: sound/soc/codecs] Error 2
+make[3]: *** Waiting for unfinished jobs....
+  AR      sound/usb/hiface/built-in.a
+  AR      sound/usb/misc/built-in.a
+  AR      sound/x86/built-in.a
+  AR      sound/xen/built-in.a
+  AR      sound/usb/usx2y/built-in.a
+  CC      sound/usb/card.o
+  CC      sound/usb/clock.o
+  CC      sound/sound_core.o
+  CC      sound/usb/endpoint.o
+  CC [M]  sound/soc/generic/simple-card.o
+  CC [M]  sound/soc/generic/audio-graph-card.o
+  LD [M]  sound/soc/generic/snd-soc-simple-card-utils.o
+  CC      sound/usb/format.o
+  LD [M]  sound/soc/generic/snd-soc-simple-card.o
+  CC      sound/usb/helper.o
+  CC      sound/usb/mixer.o
+  LD [M]  sound/soc/generic/snd-soc-audio-graph-card.o
+make[2]: *** [../scripts/Makefile.build:637: sound/soc] Error 2
+make[2]: *** Waiting for unfinished jobs....
+  CC      sound/usb/mixer_quirks.o
+  CC      sound/usb/mixer_scarlett.o
+../sound/usb/mixer.c:1902:28: warning: variable 'first_ch_bits' set but not used [-Wunused-but-set-variable]
+        unsigned int master_bits, first_ch_bits;
+                                  ^
+  CC      sound/usb/mixer_us16x08.o
+  CC      sound/usb/pcm.o
+  CC      sound/usb/power.o
+1 warning generated.
+  CC      sound/usb/proc.o
+  CC      sound/usb/quirks.o
+  CC      sound/usb/stream.o
+  CC      sound/usb/validate.o
+  CC      sound/usb/midi.o
+  AR      sound/usb/built-in.a
+make[1]: *** [/home/ja/dtgen/Makefile:1172: sound] Error 2
+make[1]: Leaving directory '/home/ja/dtgen/out'
+make: *** [Makefile:146: sub-make] Error 2
